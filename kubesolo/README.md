@@ -91,7 +91,7 @@
 
 - Download and install offline `kubesolo`
   ```
-  export KUBESOLO_VERSION="1.3.0"
+  export KUBESOLO_VERSION="1.3.1"
 
   install --directory --owner=root --group=root --mode=0755 /usr/local/src/kubesolo/${KUBESOLO_VERSION}
 
@@ -128,7 +128,7 @@
 
 - Download and upgrade offline `kubesolo`
   ```
-  export KUBESOLO_VERSION="1.3.0"
+  export KUBESOLO_VERSION="1.3.1"
 
   install --directory --owner=root --group=root --mode=0755 /usr/local/src/kubesolo/${KUBESOLO_VERSION}
 
@@ -142,7 +142,7 @@
   cd /usr/local/src/kubesolo/${KUBESOLO_VERSION}
   sha256sum --ignore-missing --check SHA256SUMS
 
-  kubesoloctl upgrade --name $(hostname -s) --version=v1.3.0 --offline-install=/usr/local/src/kubesolo/${KUBESOLO_VERSION}/kubesolo-v${KUBESOLO_VERSION}-linux-amd64-offline.tar.gz
+  kubesoloctl upgrade --name $(hostname -s) --version=v1.3.1 --offline-install=/usr/local/src/kubesolo/${KUBESOLO_VERSION}/kubesolo-v${KUBESOLO_VERSION}-linux-amd64-offline.tar.gz
   ```
 
 ## Commands
