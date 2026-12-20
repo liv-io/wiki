@@ -16,8 +16,8 @@
 
 - Download, verify and install `go`
   ```
-  export GO_VERSION="1.27.4"
-  export GO_CHECKSUM="7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840"
+  export GO_VERSION="1.27.5"
+  export GO_CHECKSUM="174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91"
 
   rm -rf /usr/local/share/go
 
