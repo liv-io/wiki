@@ -91,14 +91,14 @@
 
 - Download and install offline `kubesolo`
   ```
-  export KUBESOLO_VERSION="1.3.1"
+  export KUBESOLO_VERSION="1.3.2"
 
   install --directory --owner=root --group=root --mode=0755 /usr/local/src/kubesolo/${KUBESOLO_VERSION}
 
-  curl --proto '=https' --tlsv1.3 \
+  curl --proto '=https' --tlsv1.3 --fail \
       --location https://github.com/portainer/kubesolo/releases/download/v${KUBESOLO_VERSION}/kubesolo-v${KUBESOLO_VERSION}-linux-amd64-offline.tar.gz \
       --output /usr/local/src/kubesolo/${KUBESOLO_VERSION}/kubesolo-v${KUBESOLO_VERSION}-linux-amd64-offline.tar.gz
-  curl --proto '=https' --tlsv1.3 \
+  curl --proto '=https' --tlsv1.3 --fail \
       --location https://github.com/portainer/kubesolo/releases/download/v${KUBESOLO_VERSION}/SHA256SUMS \
       --output /usr/local/src/kubesolo/${KUBESOLO_VERSION}/SHA256SUMS
 
@@ -128,14 +128,14 @@
 
 - Download and upgrade offline `kubesolo`
   ```
-  export KUBESOLO_VERSION="1.3.1"
+  export KUBESOLO_VERSION="1.3.2"
 
   install --directory --owner=root --group=root --mode=0755 /usr/local/src/kubesolo/${KUBESOLO_VERSION}
 
-  curl --proto '=https' --tlsv1.3 \
+  curl --proto '=https' --tlsv1.3 --fail \
       --location https://github.com/portainer/kubesolo/releases/download/v${KUBESOLO_VERSION}/kubesolo-v${KUBESOLO_VERSION}-linux-amd64-offline.tar.gz \
       --output /usr/local/src/kubesolo/${KUBESOLO_VERSION}/kubesolo-v${KUBESOLO_VERSION}-linux-amd64-offline.tar.gz
-  curl --proto '=https' --tlsv1.3 \
+  curl --proto '=https' --tlsv1.3 --fail \
       --location https://github.com/portainer/kubesolo/releases/download/v${KUBESOLO_VERSION}/SHA256SUMS \
       --output /usr/local/src/kubesolo/${KUBESOLO_VERSION}/SHA256SUMS
 
