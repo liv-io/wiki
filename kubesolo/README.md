@@ -142,7 +142,7 @@
   cd /usr/local/src/kubesolo/${KUBESOLO_VERSION}
   sha256sum --ignore-missing --check SHA256SUMS
 
-  kubesoloctl upgrade --name $(hostname -s) --version=v1.3.1 --offline-install=/usr/local/src/kubesolo/${KUBESOLO_VERSION}/kubesolo-v${KUBESOLO_VERSION}-linux-amd64-offline.tar.gz
+  kubesoloctl upgrade --name $(hostname -s) --version=v1.3.2 --offline-install=/usr/local/src/kubesolo/${KUBESOLO_VERSION}/kubesolo-v${KUBESOLO_VERSION}-linux-amd64-offline.tar.gz
   ```
 
 ## Commands
